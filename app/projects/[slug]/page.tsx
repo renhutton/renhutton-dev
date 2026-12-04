@@ -9,6 +9,10 @@ import AppMockup from "@/components/AppMockup";
 import RouteMap from "@/components/RouteMap";
 import SystemDiagram from "@/components/SystemDiagram";
 import DatabaseShowcase from "@/components/DatabaseShowcase";
+import PipelineDiagram from "@/components/PipelineDiagram";
+import ScanComparison from "@/components/ScanComparison";
+import CaseDatabase from "@/components/CaseDatabase";
+import ViewerMockup from "@/components/ViewerMockup";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
@@ -94,6 +98,14 @@ export default async function ProjectPage({
                         <RouteMap />
                         <SystemDiagram />
                         <DatabaseShowcase />
+                    </>
+                )}
+                {project.slug === "forensicnerf" && (
+                    <>
+                        <ViewerMockup />
+                        <PipelineDiagram />
+                        <ScanComparison />
+                        <CaseDatabase />
                     </>
                 )}
                 {project.images?.map((image) => (

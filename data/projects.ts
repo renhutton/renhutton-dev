@@ -87,8 +87,21 @@ mapping[name] = match if score >= score_cutoff else None`,
             "An Android app records video along with the phone's position. A desktop app then uses Nerfstudio to turn the recording into a 3D Gaussian splat on a local GPU, so sensitive footage never has to go to the cloud.",
             "In the Unity viewer, investigators can move around the scene, mark evidence, measure distances and export a report. File checksums and an audit log help show whether a capture has been changed.",
         ],
-        tech: ["Python", "Unity", "C#", "Nerfstudio", "Gaussian Splatting", "ARCore", "COLMAP", "SQLite"],
+        tech: ["Python", "Kotlin", "Unity", "C#", "Nerfstudio", "Gaussian Splatting", "ARCore", "COLMAP", "SQLite"],
         githubUrl: "https://github.com/Yoshiaroo1/CS302.3-MVP-Development",
+
+        snippet: {
+            file: "schema.sql",
+            lang: "sql",
+            caption: "Evidence is only useful if you can show it hasn't been changed. I designed the case database to store a checksum, a kind of digital fingerprint, for every capture so it can be checked again later.",
+            code: `CREATE TABLE IF NOT EXISTS case_record (
+    case_id           TEXT PRIMARY KEY,
+    investigator_id   TEXT NOT NULL,
+    timestamp         TEXT NOT NULL,
+    checksum          TEXT NOT NULL,
+    checksum_verified INTEGER NOT NULL DEFAULT 0
+);`,
+        },
     },
 ];
 
