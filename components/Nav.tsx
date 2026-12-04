@@ -3,12 +3,12 @@
 import { useEffect, useState } from "react";
 
 const links = [
-  { href: "#about", label: "about" },
-  { href: "#projects", label: "projects" },
-  { href: "#skills", label: "skills" },
-  { href: "#experience", label: "experience" },
-  { href: "#education", label: "education" },
-  { href: "#contact", label: "contact" },
+  { href: "/#about", label: "about" },
+  { href: "/#projects", label: "projects" },
+  { href: "/#skills", label: "skills" },
+  { href: "/#experience", label: "experience" },
+  { href: "/#education", label: "education" },
+  { href: "/#contact", label: "contact" },
 ];
 
 export default function Nav() {
@@ -30,7 +30,7 @@ export default function Nav() {
     >
       <nav className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
         <a
-          href="#top"
+          href="/#top"
           className="font-mono text-accent text-sm tracking-tight hover:opacity-80 transition-opacity"
         >
           ~/renhutton

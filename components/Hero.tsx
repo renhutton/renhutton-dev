@@ -32,7 +32,7 @@ export default function Hero() {
         transition={{ duration: 0.6, delay: 0.3 }}
         className="text-lg sm:text-xl text-muted mb-2 font-mono"
       >
-        <span className="text-accent">&gt;</span>{" "}final-year software engineering student
+        <span className="text-accent">&gt;</span>{" "}Graduate Software Engineer
       </motion.p>
 
       <motion.p
@@ -41,7 +41,7 @@ export default function Hero() {
         transition={{ duration: 0.6, delay: 0.4 }}
         className="text-lg sm:text-xl text-muted mb-2 font-mono"
       >
-        <span className="text-accent">&gt;</span>{" "}computer vision &amp; machine learning
+        <span className="text-accent">&gt;</span>{" "}Computer Vision &amp; Machine Learning
       </motion.p>
 
       <motion.p
@@ -50,7 +50,7 @@ export default function Hero() {
         transition={{ duration: 0.6, delay: 0.5 }}
         className="text-lg sm:text-xl text-muted mb-2 font-mono cursor"
       >
-        <span className="text-accent">&gt;</span>{" "}te whanganui-a-tara, nz
+        <span className="text-accent">&gt;</span>{" "}Wellington, NZ
       </motion.p>
 
       <motion.div

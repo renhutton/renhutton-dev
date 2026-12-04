@@ -25,7 +25,7 @@ export default function Contact() {
 
       <div className="max-w-2xl">
         <p className="text-muted leading-relaxed mb-8">
-          I'm currently open to graduate roles in software engineering or adjacent fields. Please reach out if you have an opportunity that you think would be a good fit.
+          I'm currently open to graduate roles or full-time employment in software engineering or adjacent fields. Please reach out if you have an opportunity that you think would be a good fit.
         </p>
 
         <ul className="space-y-3 font-mono text-sm">

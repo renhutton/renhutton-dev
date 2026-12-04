@@ -13,7 +13,7 @@ const roles: Role[] = [
     role: "Software Engineering Intern",
     company: "WellOral",
     location: "Wellington, NZ",
-    period: "Current",
+    period: "2026",
     bullets: [
       "Designed and developed a gesture-based control system enabling contact-free interaction with computers, built for surgeons in the operating theatre.",
       "Applied machine learning to interpret hand movements and translate them into real-time computer commands.",
@@ -23,15 +23,15 @@ const roles: Role[] = [
     ],
   },
   {
-    role: "Barista & Sales Assistant",
+    role: "Barista & Sales",
     company: "Coffee Supreme",
     location: "Wellington, NZ",
     period: "Current",
     bullets: [
-      "Currently at Coffee Supreme, capping off nine years of hospitality experience while completing my software engineering degree.",
-      "Balancing full-time study, an internship, and part-time work, demonstrates strong time management and the ability to perform well under pressure.",
-      "Communicate clearly and adapt quickly in fast-paced, customer-facing environments.",
-      "Built transferable skills in communication, teamwork, and operations that complement my growth as an engineer.",
+      "Currently working at Coffee Supreme, Midland Park as a collaborative and energetic team member",
+      "Maintaining positive working relationships with other staff and great customer rapport.",
+      "Particpate regularly in team meetings, offering constructive feedback and suggestions for continous improvements to customer experience and operations.",
+      "Built transferable skills in communication and teamwork that compliment my growth as an engineer.",
     ],
   },
   {
@@ -44,6 +44,18 @@ const roles: Role[] = [
       "Managed ordering, stock takes, and floor rotations to ensure everything ran smoothly.",
       "Implemented workflow improvements at the coffee station that increased efficiency for myself and my team.",
       "Developed leadership, communication, and organizational skills during my time in this role.",
+    ],
+  },
+  {
+    role: "Cafe Manager",
+    company: "Tomboy",
+    location: "Wellington, NZ",
+    period: "2025",
+    bullets: [
+      "Oversaw all day-to-day operations, including rostering, supply ordering, team managment and training,",
+      "Managed recruitment from interviewing to hiring, delivering onboarding and ongoing training for new and existing staff.",
+      "Fostered a positive work environment, enforcing staff well-being and consistently meeting service standards.",
+      "Worked confidently alongside full-time study, demonstrating strong prioritzation skills and time managment.",
     ],
   },
 ];

@@ -12,7 +12,7 @@ const qualifications: Qualification[] = [
   {
     degree: "Bachelor of Software Engineering",
     institution: "YOOBEE Colleges of Creative Innovation",
-    location: "Te Whanganui-a-Tara, New Zealand",
+    location: "Wellington, NZ",
     year: "2024 - 2026",
     details: [
       "GPA: 8.7/9.0",
@@ -20,6 +20,18 @@ const qualifications: Qualification[] = [
       "Relevant work: Data Structures, Algorithms, Machine Learning, Computer Vision, Software Architecture",
     ],
   },
+  {
+    degree: "Diploma in Animation",
+    institution: "YOOBEE Colleges of Creative Innovation",
+    location: "Wellington, NZ",
+    year: "2023",
+    details: [
+      "Worked on live animation, 3D modelling using AutoDesk Maya",
+      "Relevant work: 3D Design, Animation",
+    ],
+  },
+
+
 ];
 
 export default function Education() {
