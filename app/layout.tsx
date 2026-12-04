@@ -17,12 +17,12 @@ const sans = Inter({
 export const metadata: Metadata = {
   title: "Ren Hutton — Software Engineer",
   description:
-    "Final-year software engineering student in Wellington, focused on computer vision and machine learning. Currently building gesture-based interaction software for WellOral.",
+    "Graduate software engineer in Wellington, focused on computer vision and machine learning. Built gesture-based interaction software during an internship at WellOral.",
   metadataBase: new URL("https://renhutton.dev"),
   openGraph: {
     title: "Ren Hutton — Software Engineer",
     description:
-      "Final-year software engineering student in Wellington, focused on computer vision and machine learning.",
+      "Graduate software engineer in Wellington, focused on computer vision and machine learning.",
     url: "https://renhutton.dev",
     siteName: "renhutton.dev",
     type: "website",
