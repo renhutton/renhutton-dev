@@ -57,20 +57,24 @@ cursor_y = int(cursor_y + alpha * (target_y - cursor_y))`,
             "A collaboratively built navigation system that combines traffic data and crime statistics with geospatial mapping.",
             "PathShield was designed to steer drivers away from high-crime areas and heavy traffic. The prototype compares two driving routes on a map and estimates the travel time and cost. It's built in Python with OSMnx, GeoPandas, and NetworkX.",
         ],
+        learnt: [
+            "The biggest thing I learnt is how messy real-world data can be. Some of the data we wanted, like street lighting, wasn't available, and the police and map data used different names for the same places. Cleaning and matching it all had to come before we could build anything on top of it.",
+            "I also learnt how much speed matters to the people using an app. Our first version rebuilt the road map for every search, which made it slow. Saving a copy to reuse cut the waiting time.",
+        ],
         tech: ["Python", "OSMnx", "GeoPandas", "NetworkX", "Data Analysis", "Geospatial Mapping"],
         githubUrl: "https://github.com/Yoshiaroo1/205.2-assessment",
 
         snippet: {
-            file: "routes_ai.py",
+            file: "linked_position.py",
             lang: "python",
-            caption: "People type in addresses, but the road network is made up of intersections. I solved this by finding the closest intersection to each address, then working out the shortest route between them.",
-            code: `start_point = ox.geocode(start_address + ", Auckland, New Zealand")
-end_point = ox.geocode(end_address + ", Auckland, New Zealand")
+            caption: "The police data says 'Mt Eden' but the map data says 'Mount Eden'. I solved this by tidying up the names, then using fuzzy matching to find the closest match for the ones that were still different.",
+            code: `s = unidecode(s)             # remove accents
+s = expand_abbreviations(s)  # expand abbreviations
 
-orig_node = ox.distance.nearest_nodes(G, start_point[1], start_point[0])
-dest_node = ox.distance.nearest_nodes(G, end_point[1], end_point[0])
-
-route = nx.shortest_path(G, orig_node, dest_node, weight='length')`,
+match, score, _ = process.extractOne(
+    str(name), choices, scorer=fuzz.token_sort_ratio
+)
+mapping[name] = match if score >= score_cutoff else None`,
         },
     },
     {

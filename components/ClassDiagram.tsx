@@ -81,7 +81,7 @@ const classes: ClassBox[] = [
     },
 ];
 
-function Members({ symbol, items }: { symbol: string; items: string[] }) {
+export function Members({ symbol, items }: { symbol: string; items: string[] }) {
     return (
         <ul className="px-3 py-2 space-y-1">
             {items.map((item) => (
@@ -93,7 +93,7 @@ function Members({ symbol, items }: { symbol: string; items: string[] }) {
     );
 }
 
-function Arrow({ direction, place, label, dashed }: NonNullable<ClassBox["arrow"]>) {
+export function Arrow({ direction, place, label, dashed }: NonNullable<ClassBox["arrow"]>) {
     const line = `border-accent ${dashed ? "border-dashed" : ""}`;
 
     return (

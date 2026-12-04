@@ -5,6 +5,10 @@ import GestureTable from "@/components/GestureTable";
 import ClassDiagram from "@/components/ClassDiagram";
 import ConfusionMatrix from "@/components/ConfusionMatrix";
 import { CaseMockup, ScreenMountMockup } from "@/components/HardwareMockups";
+import AppMockup from "@/components/AppMockup";
+import RouteMap from "@/components/RouteMap";
+import SystemDiagram from "@/components/SystemDiagram";
+import DatabaseShowcase from "@/components/DatabaseShowcase";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Nav from "@/components/Nav";
@@ -82,6 +86,14 @@ export default async function ProjectPage({
                         <ConfusionMatrix />
                         <CaseMockup />
                         <ScreenMountMockup />
+                    </>
+                )}
+                {project.slug === "pathshield" && (
+                    <>
+                        <AppMockup />
+                        <RouteMap />
+                        <SystemDiagram />
+                        <DatabaseShowcase />
                     </>
                 )}
                 {project.images?.map((image) => (

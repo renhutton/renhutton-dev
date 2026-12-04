@@ -73,7 +73,7 @@ export default function TypedCode({ file, lines }: Props) {
                 <span className="ml-2 text-xs text-muted">{file}</span>
             </div>
 
-            <pre className="relative overflow-x-auto p-4 text-sm">
+            <pre className="relative overflow-x-auto p-4 text-sm [font-variant-ligatures:none]">
                 <code>
                     {chars.map(({ char, color }, i) => (
                         <Fragment key={i}>
