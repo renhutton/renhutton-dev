@@ -55,10 +55,23 @@ cursor_y = int(cursor_y + alpha * (target_y - cursor_y))`,
             "A navigation system that helps users plot safer, more informed routes through Auckland city.",
         rundown: [
             "A collaboratively built navigation system that combines traffic data and crime statistics with geospatial mapping.",
-            "PathShield provides real-time risk assessments for different routes. It's built in Python with OSMnx, GeoPandas, and NetworkX.",
+            "PathShield was designed to steer drivers away from high-crime areas and heavy traffic. The prototype compares two driving routes on a map and estimates the travel time and cost. It's built in Python with OSMnx, GeoPandas, and NetworkX.",
         ],
         tech: ["Python", "OSMnx", "GeoPandas", "NetworkX", "Data Analysis", "Geospatial Mapping"],
         githubUrl: "https://github.com/Yoshiaroo1/205.2-assessment",
+
+        snippet: {
+            file: "routes_ai.py",
+            lang: "python",
+            caption: "People type in addresses, but the road network is made up of intersections. I solved this by finding the closest intersection to each address, then working out the shortest route between them.",
+            code: `start_point = ox.geocode(start_address + ", Auckland, New Zealand")
+end_point = ox.geocode(end_address + ", Auckland, New Zealand")
+
+orig_node = ox.distance.nearest_nodes(G, start_point[1], start_point[0])
+dest_node = ox.distance.nearest_nodes(G, end_point[1], end_point[0])
+
+route = nx.shortest_path(G, orig_node, dest_node, weight='length')`,
+        },
     },
     {
         slug: "forensicnerf",
