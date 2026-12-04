@@ -30,8 +30,8 @@ const roles: Role[] = [
     bullets: [
       "Currently working at Coffee Supreme, Midland Park as a collaborative and energetic team member",
       "Maintaining positive working relationships with other staff and great customer rapport.",
-      "Particpate regularly in team meetings, offering constructive feedback and suggestions for continous improvements to customer experience and operations.",
-      "Built transferable skills in communication and teamwork that compliment my growth as an engineer.",
+      "Participate regularly in team meetings, offering constructive feedback and suggestions for continuous improvements to customer experience and operations.",
+      "Built transferable skills in communication and teamwork that complement my growth as an engineer.",
     ],
   },
   {
@@ -52,10 +52,10 @@ const roles: Role[] = [
     location: "Wellington, NZ",
     period: "2025",
     bullets: [
-      "Oversaw all day-to-day operations, including rostering, supply ordering, team managment and training,",
+      "Oversaw all day-to-day operations, including rostering, supply ordering, team management and training.",
       "Managed recruitment from interviewing to hiring, delivering onboarding and ongoing training for new and existing staff.",
       "Fostered a positive work environment, enforcing staff well-being and consistently meeting service standards.",
-      "Worked confidently alongside full-time study, demonstrating strong prioritzation skills and time managment.",
+      "Worked confidently alongside full-time study, demonstrating strong prioritisation skills and time management.",
     ],
   },
 ];

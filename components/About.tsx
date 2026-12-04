@@ -10,7 +10,7 @@ export default function About() {
           <p>
             I&apos;m a 2026 graduate with a bachelor of software engineering based in{" "}
             <span className="text-accent">Te Whanganui-a-Tara</span>, currently
-            desinging and building tools that bridge machine learning research and real-world use.
+            designing and building tools that bridge machine learning research and real-world use.
           </p>
           <p>
             Through my internship at{" "}
